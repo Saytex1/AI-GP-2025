@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV & Lettre Optimiseur</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>📄 CV & Lettre Optimiseur</h1>
+      <p class="subtitle">Propulsé par Gemini AI</p>
+    </header>
+
+    <!-- Configuration API -->
+    <div class="section" id="config-section">
+      <h2>🔑 Configuration API</h2>
+      <div class="input-group">
+        <label for="api-key">Clé API Gemini:</label>
+        <input type="password" id="api-key" placeholder="Entrez votre clé API Gemini">
+        <button id="save-api-key" class="btn btn-secondary">Sauvegarder</button>
+      </div>
+      <p class="help-text">
+        <a href="https://makersuite.google.com/app/apikey" target="_blank">Obtenir une clé API</a>
+      </p>
+      <div id="api-status" class="status-message"></div>
+    </div>
+
+    <!-- Upload Documents -->
+    <div class="section" id="upload-section">
+      <h2>📤 Vos Documents</h2>
+      
+      <div class="upload-group">
+        <label for="cv-upload">CV (PDF/DOCX/TXT):</label>
+        <input type="file" id="cv-upload" accept=".pdf,.doc,.docx,.txt">
+        <div id="cv-status" class="file-status"></div>
+      </div>
+
+      <div class="upload-group">
+        <label for="cover-letter-upload">Lettre de Motivation (PDF/DOCX/TXT):</label>
+        <input type="file" id="cover-letter-upload" accept=".pdf,.doc,.docx,.txt">
+        <div id="cover-letter-status" class="file-status"></div>
+      </div>
+    </div>
+
+    <!-- Analyse et Génération -->
+    <div class="section" id="action-section">
+      <h2>✨ Optimisation</h2>
+      <button id="analyze-btn" class="btn btn-primary" disabled>
+        Analyser l'Offre et Adapter mes Documents
+      </button>
+      <div id="progress" class="progress-container" style="display: none;">
+        <div class="progress-bar"></div>
+        <p class="progress-text">Analyse en cours...</p>
+      </div>
+    </div>
+
+    <!-- Résultats -->
+    <div class="section" id="results-section" style="display: none;">
+      <h2>📋 Résultats</h2>
+      
+      <div class="result-tabs">
+        <button class="tab-btn active" data-tab="job-analysis">Analyse du Poste</button>
+        <button class="tab-btn" data-tab="cv-adapted">CV Adapté</button>
+        <button class="tab-btn" data-tab="letter-adapted">Lettre Adaptée</button>
+      </div>
+
+      <div class="tab-content active" id="job-analysis">
+        <h3>Analyse de l'Offre</h3>
+        <div id="job-analysis-content" class="content-box"></div>
+      </div>
+
+      <div class="tab-content" id="cv-adapted">
+        <h3>CV Optimisé</h3>
+        <div id="cv-adapted-content" class="content-box"></div>
+        <button id="download-cv" class="btn btn-download">Télécharger le CV</button>
+      </div>
+
+      <div class="tab-content" id="letter-adapted">
+        <h3>Lettre de Motivation Optimisée</h3>
+        <div id="letter-adapted-content" class="content-box"></div>
+        <button id="download-letter" class="btn btn-download">Télécharger la Lettre</button>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <p class="version">v1.0.0</p>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
+

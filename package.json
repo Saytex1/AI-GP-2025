@@ -1,0 +1,28 @@
+{
+  "name": "cv-lettre-optimiseur-chrome-extension",
+  "version": "1.0.0",
+  "description": "Extension Chrome pour optimiser CV et lettre de motivation avec l'API Gemini",
+  "author": "Mehdi Belmihoub",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/votre-username/cv-lettre-optimiseur"
+  },
+  "keywords": [
+    "chrome-extension",
+    "gemini",
+    "ai",
+    "cv",
+    "lettre-motivation",
+    "job-search",
+    "recrutement",
+    "ia"
+  ],
+  "scripts": {
+    "generate-icons": "python3 generate_icons.py",
+    "open-generator": "open generate_icons.html"
+  },
+  "devDependencies": {},
+  "dependencies": {}
+}
+

@@ -1,0 +1,39 @@
+# Extension Chrome
+*.crx
+*.pem
+*.zip
+
+# Données utilisateur
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Fichiers temporaires
+*.tmp
+temp/
+tmp/
+
+# API Keys (si jamais quelqu'un les stocke par erreur)
+*api_key*
+*apikey*
+.env
+

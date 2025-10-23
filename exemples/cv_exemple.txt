@@ -1,0 +1,82 @@
+JEAN DUPONT
+Développeur Full Stack Senior
+jean.dupont@email.com | +33 6 12 34 56 78 | linkedin.com/in/jeandupont
+Paris, France
+
+RÉSUMÉ PROFESSIONNEL
+-------------------
+Développeur Full Stack passionné avec 6 ans d'expérience dans la conception et le développement d'applications web modernes. Expertise en JavaScript/TypeScript, React, Node.js et architecture cloud. Spécialisé dans la création de solutions scalables et performantes. Adepte des méthodologies agiles et du travail en équipe.
+
+EXPÉRIENCE PROFESSIONNELLE
+-------------------------
+Développeur Full Stack Senior | TechCorp Solutions | Paris
+Septembre 2020 - Présent
+• Développement d'une plateforme SaaS B2B utilisée par plus de 50 000 utilisateurs
+• Migration de l'architecture monolithique vers une architecture microservices, réduisant le temps de déploiement de 70%
+• Mise en place d'une pipeline CI/CD avec GitLab, Docker et Kubernetes
+• Optimisation des performances frontend, améliorant le temps de chargement de 45%
+• Mentorat de 3 développeurs juniors et révisions de code régulières
+• Technologies: React, Node.js, TypeScript, MongoDB, PostgreSQL, Redis, AWS
+
+Développeur Full Stack | StartupHub | Paris
+Janvier 2018 - Août 2020
+• Développement from scratch d'une application mobile-first pour la gestion de projets
+• Création d'une API RESTful gérant 1M+ requêtes par jour
+• Implémentation d'un système d'authentification OAuth2 et JWT
+• Intégration de services tiers (Stripe, SendGrid, Twilio)
+• Participation active aux choix techniques et à l'architecture
+• Technologies: Vue.js, Express.js, MySQL, Firebase, Google Cloud Platform
+
+Développeur Web Junior | WebAgency Pro | Lyon
+Juin 2016 - Décembre 2017
+• Développement de sites web et applications web pour divers clients
+• Maintenance et amélioration de sites existants
+• Création d'interfaces responsive et accessibles
+• Collaboration avec designers et chefs de projet
+• Technologies: HTML5, CSS3, JavaScript, PHP, WordPress, MySQL
+
+COMPÉTENCES TECHNIQUES
+---------------------
+Langages: JavaScript (ES6+), TypeScript, Python, PHP, HTML5, CSS3, SQL
+Frontend: React, Vue.js, Next.js, Redux, Styled Components, Tailwind CSS, Webpack
+Backend: Node.js, Express.js, NestJS, GraphQL, REST API, Microservices
+Bases de données: MongoDB, PostgreSQL, MySQL, Redis
+DevOps: Docker, Kubernetes, CI/CD, GitLab, GitHub Actions, Jenkins
+Cloud: AWS (EC2, S3, Lambda, RDS), Google Cloud Platform, Heroku
+Outils: Git, Jira, Confluence, Postman, VS Code, Figma
+Méthodologies: Agile/Scrum, TDD, Clean Code, Design Patterns
+
+COMPÉTENCES COMPORTEMENTALES
+---------------------------
+Leadership technique, Communication, Travail d'équipe, Résolution de problèmes, 
+Adaptabilité, Gestion du temps, Mentorat, Esprit critique
+
+FORMATION
+---------
+Master Informatique - Ingénierie Logicielle | Université de Lyon | 2016
+Spécialisation en développement web et architectures distribuées
+Licence Informatique | Université de Lyon | 2014
+
+CERTIFICATIONS
+--------------
+AWS Certified Solutions Architect - Associate | Amazon Web Services | 2022
+Professional Scrum Master I (PSM I) | Scrum.org | 2021
+
+LANGUES
+-------
+Français: Langue maternelle
+Anglais: Courant (C1) - TOEIC 950/990
+Espagnol: Intermédiaire (B1)
+
+PROJETS PERSONNELS & OPEN SOURCE
+--------------------------------
+• Contributeur régulier à plusieurs projets open source (React, Node.js)
+• Créateur d'une librairie NPM avec 5K+ téléchargements mensuels
+• Blog technique avec articles sur l'architecture logicielle et les bonnes pratiques
+• Participation à des hackathons (2 fois lauréat)
+
+CENTRES D'INTÉRÊT
+-----------------
+Veille technologique, Conférences tech (participant et speaker), Photographie, 
+Course à pied, Échecs
+

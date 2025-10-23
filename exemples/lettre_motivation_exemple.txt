@@ -1,0 +1,18 @@
+Objet: Candidature pour un poste de Développeur Full Stack
+
+Madame, Monsieur,
+
+Actuellement Développeur Full Stack Senior avec 6 ans d'expérience, je suis à la recherche de nouvelles opportunités professionnelles pour contribuer à des projets innovants et ambitieux. Mon parcours m'a permis de développer une expertise solide en développement web moderne, de la conception à la mise en production.
+
+Au cours de mes expériences, notamment chez TechCorp Solutions, j'ai participé à la refonte complète d'une plateforme SaaS utilisée par plus de 50 000 utilisateurs. J'ai piloté la migration d'une architecture monolithique vers des microservices, réduisant ainsi le temps de déploiement de 70% et améliorant significativement la scalabilité du système. Cette expérience m'a permis de maîtriser les technologies cloud (AWS, Kubernetes, Docker) et de développer une vision architecturale à long terme.
+
+Ma double compétence frontend et backend me permet d'avoir une vision globale des projets et de contribuer efficacement à toutes les phases de développement. Je suis particulièrement passionné par l'optimisation des performances, la qualité du code et le partage de connaissances avec mes pairs. J'ai d'ailleurs mentoré plusieurs développeurs juniors et contribué activement à l'amélioration des pratiques de développement au sein de mes équipes.
+
+Au-delà de mes compétences techniques en JavaScript/TypeScript, React, Node.js et architectures cloud, je valorise le travail d'équipe, la communication et l'agilité. Je suis convaincu que la réussite d'un projet repose autant sur la qualité technique que sur la collaboration et l'alignement des objectifs.
+
+Convaincu que mon profil et mon expérience peuvent apporter une réelle valeur ajoutée à vos projets, je serais ravi d'échanger avec vous pour discuter de la manière dont je pourrais contribuer à vos ambitions techniques.
+
+Dans l'attente de votre retour, je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.
+
+Jean Dupont
+
